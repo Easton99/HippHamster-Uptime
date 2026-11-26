@@ -1,6 +1,6 @@
 # HippHamster Uptime
 
-Checks the hipphamster sites every 10 minutes **from outside the VPS** (GitHub Actions), so it still works when the server itself is down. It DMs Adam via the HippHamster Discord bot:
+Checks the hipphamster sites about every 10 minutes **from outside the VPS** (GitHub Actions), so it still works when the server itself is down. It DMs Adam via the HippHamster Discord bot:
 
 - 🔴 when a site fails **2 checks in a row** (about 20 minutes, so single blips don't page anyone)
 - ✅ when the site recovers, with how long it was down
