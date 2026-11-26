@@ -65,6 +65,10 @@ async function dm(embed) {
   }
 }
 
+if (process.env.TEST_DM === "true") {
+  await dm({ title: "🧪 Uptime monitoring test", color: 0x6366f1, description: `This is a test from the HippHamster uptime checker (run by hand).\nIf you can read this, down/recovery alerts will reach you. Checking ${CHECKS.length} sites every 10 min.` });
+}
+
 // ── HTTP checks (one retry inside the run to ride out blips) ──
 for (const c of CHECKS) {
   let r = await probe(c);
