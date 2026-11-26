@@ -1,0 +1,40 @@
+# Every 10 minutes: check the hipphamster sites from outside the VPS and DM Adam on Discord
+# if one goes down (after 2 failed checks in a row), comes back, or has a certificate about to expire.
+# State is committed back to the repo only when something changes.
+name: Uptime
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: uptime
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check sites
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_USER_ID: ${{ secrets.DISCORD_USER_ID }}
+        run: node check.mjs
+      - name: Save state if it changed
+        run: |
+          if [ -n "$(git status --porcelain state.json README.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add state.json README.md
+            git commit -q -m "status: $(cat .last-change 2>/dev/null || echo update)"
+            git push -q
+          fi
