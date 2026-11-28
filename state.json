@@ -4,37 +4,43 @@
       "status": "up",
       "fails": 0,
       "since": "2026-11-26T17:05:10.783Z",
-      "lastMs": 105
+      "lastMs": 414
     },
     "gold": {
       "status": "up",
       "fails": 0,
       "since": "2026-11-26T17:05:10.850Z",
-      "lastMs": 66
+      "lastMs": 294
     },
     "cs": {
       "status": "up",
       "fails": 0,
       "since": "2026-11-26T17:05:10.912Z",
-      "lastMs": 62
+      "lastMs": 305
     },
     "docs": {
       "status": "up",
       "fails": 0,
       "since": "2026-11-26T17:05:10.962Z",
-      "lastMs": 50
+      "lastMs": 279
     },
     "bot-site": {
       "status": "up",
       "fails": 0,
       "since": "2026-11-26T17:05:11.082Z",
-      "lastMs": 120
+      "lastMs": 100
     },
     "website": {
       "status": "up",
       "fails": 0,
       "since": "2026-11-26T17:05:11.203Z",
-      "lastMs": 121
+      "lastMs": 311
+    },
+    "laptop": {
+      "status": "up",
+      "fails": 0,
+      "since": "2026-11-28T18:40:10.884Z",
+      "lastMs": 336
     }
   },
   "certs": {
@@ -49,7 +55,10 @@
     },
     "docs.hipphamster.net": {
       "days": 89
+    },
+    "laptop.hipphamster.net": {
+      "days": 89
     }
   },
-  "updated": "2026-11-26T17:05:11.404Z"
+  "updated": "2026-11-28T18:40:12.263Z"
 }

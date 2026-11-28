@@ -19,6 +19,7 @@ Run it now: **Actions → Uptime → Run workflow**.
 | ForeverGold | 🟢 up |  |
 | CS2 Tracker | 🟢 up |  |
 | Docs | 🟢 up |  |
+| Laptop finder | 🟢 up |  |
 | hipphamster.online | 🟢 up |  |
 | adameaston.co.uk | 🟢 up |  |
 
@@ -28,6 +29,7 @@ Run it now: **Actions → Uptime → Run workflow**.
 | gold.hipphamster.net | 73 days |
 | cs.hipphamster.net | 89 days |
 | docs.hipphamster.net | 89 days |
+| laptop.hipphamster.net | 89 days |
 
-_Last change: 26 Nov 2026, 17:05 UK_
+_Last change: 28 Nov 2026, 18:40 UK_
 <!-- /status -->
