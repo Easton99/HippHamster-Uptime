@@ -11,10 +11,11 @@ const CHECKS = [
   { id: "gold", name: "ForeverGold", url: "https://gold.hipphamster.net/api/health", json: (j) => j.ok && j.worker?.alive !== false },
   { id: "cs", name: "CS2 Tracker", url: "https://cs.hipphamster.net/api/health" },
   { id: "docs", name: "Docs", url: "https://docs.hipphamster.net/api/health" },
+  { id: "sam", name: "Sam", url: "https://sam.hipphamster.net/api/health" },
   { id: "bot-site", name: "hipphamster.online", url: "https://www.hipphamster.online/" },
   { id: "website", name: "adameaston.co.uk", url: "https://adameaston.co.uk/" },
 ];
-const CERT_HOSTS = ["dashboard.hipphamster.net", "gold.hipphamster.net", "cs.hipphamster.net", "docs.hipphamster.net"];
+const CERT_HOSTS = ["dashboard.hipphamster.net", "gold.hipphamster.net", "cs.hipphamster.net", "docs.hipphamster.net", "sam.hipphamster.net"];
 const FAILS_BEFORE_ALERT = 2;
 const CERT_WARN_DAYS = 14;
 const KEEPALIVE_DAYS = 45; // GitHub disables cron in public repos after 60 days without a commit
